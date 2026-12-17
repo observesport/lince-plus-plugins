@@ -1,0 +1,20 @@
+{
+  "name": "lince-plus",
+  "interface": {
+    "displayName": "LINCE PLUS"
+  },
+  "plugins": [
+    {
+      "name": "lince-plus",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lince-plus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

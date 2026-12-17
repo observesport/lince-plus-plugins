@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "lince-plus-mcp": {
+      "type": "http",
+      "url": "https://mcp.lince-plus.com/mcp",
+      "oauth": {
+        "client_id": "lince-mcp",
+        "callback_port": 8976
+      }
+    }
+  }
+}

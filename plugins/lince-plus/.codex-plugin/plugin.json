@@ -1,0 +1,26 @@
+{
+  "name": "lince-plus",
+  "version": "1.0.0",
+  "description": "Work in your open LINCE PLUS tab: read the project, instrument and observations, write observations you approve, and chat.",
+  "author": {
+    "name": "LINCE PLUS",
+    "url": "https://lince-plus.com/"
+  },
+  "homepage": "https://lince-plus.com/",
+  "repository": "https://github.com/observesport/lince-plus-plugins",
+  "license": "GPL-3.0",
+  "keywords": ["lince", "systematic observation", "video", "sports"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LINCE PLUS",
+    "shortDescription": "Systematic observation of video",
+    "longDescription": "Let your agent work in the LINCE PLUS tab you have open: read the observation instrument and the session, propose and write observations (you approve them in Lince), and talk with you through the Lince chat.",
+    "developerName": "LINCE PLUS",
+    "category": "Productivity",
+    "logo": "./assets/logo.png",
+    "websiteURL": "https://lince-plus.com/",
+    "defaultPrompt": [
+      "Call wait_for_message from the Lince tools to listen to my Lince chat, answer each message with reply, and keep listening until I say stop."
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "lince-plus",
+  "owner": {
+    "name": "LINCE PLUS",
+    "url": "https://lince-plus.com/"
+  },
+  "metadata": {
+    "description": "Connect your AI agent to the LINCE PLUS tab you have open."
+  },
+  "plugins": [
+    {
+      "name": "lince-plus",
+      "source": "./claude/lince-plus",
+      "description": "Work in your open LINCE PLUS tab: read the project, instrument and observations, write observations you approve, and chat."
+    }
+  ]
+}

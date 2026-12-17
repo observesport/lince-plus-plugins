@@ -15,6 +15,19 @@ and talks with you through the Lince chat.
    account.
 4. In Lince, click **Agent** in the header and turn on **Connect agent**.
 
+## Claude Code
+
+In Claude Code, run:
+
+```
+/plugin marketplace add observesport/lince-plus-plugins
+/plugin install lince-plus@lince-plus
+```
+
+Then type `/mcp`, choose `plugin:lince-plus:lince-plus-mcp` and log in with
+your Lince account. Turn on **Connect agent** in Lince, and type
+`/lince-plus:listen` to answer your Lince chat.
+
 ## Codex CLI
 
 ```bash
@@ -27,9 +40,14 @@ Then turn on **Connect agent** in Lince, as above.
 
 ## What is inside
 
-`plugins/lince-plus/.mcp.json` points at `https://mcp.lince-plus.com/mcp` and
-logs in through the `lince-mcp` client of the Lince login server on callback
-port 8976. Lince does not accept self-registered clients, so the plugin
+Two marketplaces, one per agent, with the same server:
+
+- Codex and ChatGPT: `.agents/plugins/marketplace.json` → `plugins/lince-plus/`
+- Claude Code: `.claude-plugin/marketplace.json` → `claude/lince-plus/`
+
+Both point at `https://mcp.lince-plus.com/mcp` and log in through the
+`lince-mcp` client of the Lince login server on callback port 8976 (each tool
+spells the keys its own way, so each plugin has its own `.mcp.json`). Lince does not accept self-registered clients, so the plugin
 carries this client for you.
 
 ## Licence

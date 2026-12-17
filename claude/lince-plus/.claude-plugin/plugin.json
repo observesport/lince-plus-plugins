@@ -1,0 +1,13 @@
+{
+  "name": "lince-plus",
+  "version": "1.0.0",
+  "description": "Work in your open LINCE PLUS tab: read the project, instrument and observations, write observations you approve, and chat.",
+  "author": {
+    "name": "LINCE PLUS",
+    "url": "https://lince-plus.com/"
+  },
+  "homepage": "https://lince-plus.com/",
+  "repository": "https://github.com/observesport/lince-plus-plugins",
+  "license": "GPL-3.0",
+  "keywords": ["lince", "systematic observation", "video", "sports"]
+}
